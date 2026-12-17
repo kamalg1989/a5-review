@@ -1,0 +1,33 @@
+{
+ "template": 32415,
+ "overrides": {
+  "capital": 1500000,
+  "pos_tranches": 6,
+  "pos_top_n": 20,
+  "pos_buffer_n": 60,
+  "pos_vol_mode": "downside_fast",
+  "pos_vol_target_pct": 11.0,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1.0,
+  "pos_early_exit_days": 12,
+  "pos_early_exit_ret_pct": -7.0,
+  "pos_entry_above_sma50": true,
+  "pos_entry_above_ema21": true,
+  "pos_exit_lock_mode": "defer",
+  "pos_impact_coef": 1.0,
+  "pos_cash_cal_days": true,
+  "pos_cash_sleeve": null,
+  "pos_size_mode": "vantharp_low",
+  "pos_vt_low_days": 10,
+  "pos_stage2_backfill": true,
+  "compounding_min_capital": 1500000,
+  "pos_early_exit_continuous": true
+ },
+ "phases": [
+  0,
+  1,
+  2
+ ],
+ "idea": "OB1 continuous early exit d1-12 -7%",
+ "by": "CLAUDE_DD4"
+}

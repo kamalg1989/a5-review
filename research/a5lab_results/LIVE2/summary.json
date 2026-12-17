@@ -1,0 +1,24 @@
+{
+ "test": "LIVE2",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 19.78,
+ "max_dd": 13.33,
+ "calmar": 1.484,
+ "worst_dd": 13.33,
+ "is_calmar": 1.204,
+ "oos_calmar": 1.842,
+ "last2y_calmar": 0.604,
+ "worst_year": -1.82,
+ "uw_days": 480,
+ "vs": "",
+ "by": "SETUP",
+ "idea": "LIVE structure on the SAME template/end date as all tests (fair yardstick for 3T tests)",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 15,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_exit_lock_mode": "defer"
+ }
+}

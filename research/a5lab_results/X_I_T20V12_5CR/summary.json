@@ -1,0 +1,30 @@
+{
+ "test": "X_I_T20V12_5CR",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 16.7,
+ "max_dd": 12.023,
+ "calmar": 1.395,
+ "worst_dd": 13.22,
+ "is_calmar": 1.202,
+ "oos_calmar": 1.833,
+ "last2y_calmar": 0.503,
+ "worst_year": -1.64,
+ "uw_days": 608,
+ "vs": "LIVE2",
+ "d_cagr": -3.08,
+ "d_dd": -1.31,
+ "pass": false,
+ "by": "KAMAL-ASK",
+ "idea": "impact, 5 Cr",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 12,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_top_n": 20,
+  "pos_exit_lock_mode": "defer",
+  "pos_impact_coef": 1.0,
+  "capital": 50000000
+ }
+}

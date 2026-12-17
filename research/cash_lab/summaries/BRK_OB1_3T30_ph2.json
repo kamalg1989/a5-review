@@ -1,0 +1,33 @@
+{
+  "tag": "BRK_OB1_3T30",
+  "phase": 2,
+  "n_tranches": 3,
+  "n_trades": 5993,
+  "end_date": "2026-10-30",
+  "end_eq": 22003056.74,
+  "full": {
+    "cagr": 18.5,
+    "max_dd": 12.98,
+    "calmar": 1.425
+  },
+  "active12": {
+    "cagr": 19.42,
+    "max_dd": 12.98,
+    "calmar": 1.496
+  },
+  "IS": {
+    "cagr": 16.75,
+    "max_dd": 11.65,
+    "calmar": 1.438
+  },
+  "OOS": {
+    "cagr": 21.79,
+    "max_dd": 8.77,
+    "calmar": 2.484
+  },
+  "l24_26": {
+    "cagr": 9.24,
+    "max_dd": 8.57,
+    "calmar": 1.078
+  }
+}

@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_tranches": 3, "pos_vol_target_pct": 12, "pos_vol_lb_days": 21, "pos_vol_max_lev": 1, "pos_top_n": 20, "pos_exit_lock_mode": "defer"}, "idea": "Lead candidate on live structure: 3T+VLB21, 20 names, vol target 12. Anchor re-run; must reproduce results.md (18.99/11.47)", "by": "JUDGE", "phases": [0, 3, 6, 9, 12, 15, 18]}

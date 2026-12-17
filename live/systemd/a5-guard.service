@@ -1,0 +1,12 @@
+[Unit]
+Description=A5 live: daily relative-ATR exit guard + post-trade verify
+After=network-online.target postgresql.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/root/trade-execution-webhook
+EnvironmentFile=/root/trade-execution-webhook/.env
+# --guard creates PENDING plans only. It approves nothing, arms nothing and
+# places no order: a flagged exit still goes through approve -> dry-run -> arm.
+# --verify is read-only.
+ExecStart=/root/trade-execution-webhook/venv/bin/python live_trading/a5_live.py --mark --guard --verify

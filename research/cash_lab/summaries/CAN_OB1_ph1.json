@@ -1,0 +1,33 @@
+{
+  "tag": "CAN_OB1",
+  "phase": 1,
+  "n_tranches": 6,
+  "n_trades": 8441,
+  "end_date": "2026-10-30",
+  "end_eq": 30211335.92,
+  "full": {
+    "cagr": 20.9,
+    "max_dd": 12.61,
+    "calmar": 1.657
+  },
+  "active12": {
+    "cagr": 21.97,
+    "max_dd": 12.61,
+    "calmar": 1.742
+  },
+  "IS": {
+    "cagr": 19.04,
+    "max_dd": 12.61,
+    "calmar": 1.509
+  },
+  "OOS": {
+    "cagr": 24.6,
+    "max_dd": 9.78,
+    "calmar": 2.514
+  },
+  "l24_26": {
+    "cagr": 8.02,
+    "max_dd": 9.62,
+    "calmar": 0.834
+  }
+}

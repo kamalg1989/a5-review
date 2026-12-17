@@ -1,0 +1,1 @@
+[["CAN_COST_L2_3T30", "/root/a5lab/tests/VAL2_LIVE2_FL.json", 0, 3, {"pos_trigger_mode": "breakout", "pos_buy_delay_days": 0}], ["CAN_COST_OB1_6T20", "/root/a5lab/tests/VAL2_OB1_FL.json", 0, 6, {"pos_trigger_mode": "breakout", "pos_buy_delay_days": 0}]]

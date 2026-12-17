@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_w_mom12": 2, "pos_w_mom3": 0, "pos_exit_lock_mode": "defer"}, "idea": "Tilt rank to 12-1 momentum, drop 3m (merges OPT_MOM121; AQR 12-1, catalog IC .061 vs .021)", "by": "AGGRESSIVE+OPTIMIST", "phases": [0, 7, 14]}

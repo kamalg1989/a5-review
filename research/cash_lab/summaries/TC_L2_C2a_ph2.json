@@ -1,0 +1,33 @@
+{
+  "tag": "TC_L2_C2a",
+  "phase": 2,
+  "n_tranches": 3,
+  "n_trades": 5694,
+  "end_date": "2026-10-30",
+  "end_eq": 21273955.25,
+  "full": {
+    "cagr": 18.25,
+    "max_dd": 12.08,
+    "calmar": 1.511
+  },
+  "active12": {
+    "cagr": 19.13,
+    "max_dd": 12.08,
+    "calmar": 1.585
+  },
+  "IS": {
+    "cagr": 15.47,
+    "max_dd": 12.08,
+    "calmar": 1.281
+  },
+  "OOS": {
+    "cagr": 22.46,
+    "max_dd": 10.79,
+    "calmar": 2.081
+  },
+  "l24_26": {
+    "cagr": 8.63,
+    "max_dd": 10.79,
+    "calmar": 0.8
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "tag": "CAN_COST_OB1_6T20",
+  "phase": 2,
+  "n_tranches": 6,
+  "n_trades": 7955,
+  "end_date": "2026-10-30",
+  "end_eq": 28665525.74,
+  "full": {
+    "cagr": 20.5,
+    "max_dd": 11.6,
+    "calmar": 1.767
+  },
+  "active12": {
+    "cagr": 21.56,
+    "max_dd": 11.6,
+    "calmar": 1.858
+  },
+  "IS": {
+    "cagr": 18.63,
+    "max_dd": 11.6,
+    "calmar": 1.606
+  },
+  "OOS": {
+    "cagr": 24.17,
+    "max_dd": 9.54,
+    "calmar": 2.532
+  },
+  "l24_26": {
+    "cagr": 10.68,
+    "max_dd": 9.54,
+    "calmar": 1.119
+  }
+}

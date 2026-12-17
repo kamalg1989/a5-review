@@ -1,0 +1,8 @@
+[Unit]
+Description=Refresh NSE surveillance flags (GSM/ASM/ESM) into symbols_meta
+
+[Service]
+Type=oneshot
+WorkingDirectory=/root/trade-execution-webhook
+EnvironmentFile=/root/trade-execution-webhook/.env
+ExecStart=/root/trade-execution-webhook/venv/bin/python market_data_setup/scripts/update_surveillance.py

@@ -1,0 +1,30 @@
+{
+ "test": "X_E_T20V12_M43",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 17.507,
+ "max_dd": 11.793,
+ "calmar": 1.486,
+ "worst_dd": 12.15,
+ "is_calmar": 1.243,
+ "oos_calmar": 1.951,
+ "last2y_calmar": 0.444,
+ "worst_year": -2.04,
+ "uw_days": 747,
+ "vs": "LIVE2",
+ "d_cagr": -2.27,
+ "d_dd": -1.54,
+ "pass": false,
+ "by": "KAMAL-ASK",
+ "idea": "early exit day5 <= -4.3%, T20V12",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 12,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_top_n": 20,
+  "pos_exit_lock_mode": "defer",
+  "pos_early_exit_days": 5,
+  "pos_early_exit_ret_pct": -4.3
+ }
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=A5 live: poll Dhan for fills and reconcile the book
+After=network-online.target postgresql.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/root/trade-execution-webhook
+EnvironmentFile=/root/trade-execution-webhook/.env
+# --sync --arm only READS fills and records them. It cannot place an order.
+ExecStart=/root/trade-execution-webhook/venv/bin/python live_trading/a5_exec.py --sync --arm
+ExecStartPost=/root/trade-execution-webhook/venv/bin/python live_trading/a5_live.py --verify --reconcile

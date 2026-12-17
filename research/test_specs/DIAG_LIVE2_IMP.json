@@ -1,0 +1,19 @@
+{
+ "template": 32415,
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 15,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_exit_lock_mode": "defer",
+  "capital": 1500000,
+  "pos_impact_coef": 1.0,
+  "pos_cash_cal_days": true,
+  "pos_save_diag": "/root/a5lab/agy_lab/diag/DIAG_LIVE2_IMP"
+ },
+ "phases": [
+  0
+ ],
+ "idea": "diag repeat of VAL_LIVE2_IMP (must match exactly)",
+ "by": "CLAUDE_NEXT"
+}

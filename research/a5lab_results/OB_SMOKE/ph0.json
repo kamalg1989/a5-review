@@ -1,0 +1,42 @@
+{
+ "test": "OB_SMOKE",
+ "phase": "0",
+ "run_id": 900283,
+ "status": "COMPLETED",
+ "n_tranches": 6,
+ "minutes": 2.5,
+ "full": {
+  "cagr": 4.33,
+  "max_dd": 13.01,
+  "calmar": 0.333
+ },
+ "active12": {
+  "cagr": 19.78,
+  "max_dd": 7.81,
+  "calmar": 2.532
+ },
+ "IS": {
+  "cagr": 4.33,
+  "max_dd": 13.01,
+  "calmar": 0.333
+ },
+ "OOS": null,
+ "last2y": {
+  "cagr": 4.33,
+  "max_dd": 13.01,
+  "calmar": 0.333
+ },
+ "sub_12_15": {
+  "cagr": 19.78,
+  "max_dd": 7.81,
+  "calmar": 2.532
+ },
+ "sub_15_19": null,
+ "sub_19_23": null,
+ "sub_23_26": null,
+ "roll3y": null,
+ "years": {
+  "2011": -8.84,
+  "2012": 19.38
+ }
+}

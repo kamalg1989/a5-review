@@ -1,0 +1,33 @@
+{
+  "tag": "CAN_COST_L2_3T30",
+  "phase": 1,
+  "n_tranches": 3,
+  "n_trades": 5991,
+  "end_date": "2026-10-30",
+  "end_eq": 20866929.85,
+  "full": {
+    "cagr": 18.1,
+    "max_dd": 13.03,
+    "calmar": 1.389
+  },
+  "active12": {
+    "cagr": 18.95,
+    "max_dd": 13.03,
+    "calmar": 1.454
+  },
+  "IS": {
+    "cagr": 15.63,
+    "max_dd": 13.03,
+    "calmar": 1.199
+  },
+  "OOS": {
+    "cagr": 21.94,
+    "max_dd": 12.06,
+    "calmar": 1.819
+  },
+  "l24_26": {
+    "cagr": 7.21,
+    "max_dd": 12.06,
+    "calmar": 0.597
+  }
+}

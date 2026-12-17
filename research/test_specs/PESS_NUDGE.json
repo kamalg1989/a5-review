@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_atr_max_pct": 5.5, "pos_max_extension_x": 3.0, "pos_atr_rel_mult": 1.75, "pos_exit_lock_mode": "defer"}, "idea": "STRESS: nudge three tuned thresholds (ATR max 5.5, extension 3.0, ATR rel 1.75); a real edge sits on a plateau. Not an adoption candidate", "by": "PESSIMIST", "phases": [0, 7, 14]}

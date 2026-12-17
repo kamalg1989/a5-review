@@ -1,0 +1,9 @@
+[Unit]
+Description=A5 ATR guard, every trading evening after the indicator compute
+
+[Timer]
+OnCalendar=Mon..Fri 19:40 Asia/Kolkata
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,32 @@
+{
+  "template": 32415,
+  "overrides": {
+    "capital": 1500000,
+    "pos_tranches": 6,
+    "pos_vol_lb_days": 21,
+    "pos_vol_max_lev": 1.15,
+    "pos_exit_lock_mode": "defer",
+    "pos_impact_coef": 1.0,
+    "pos_top_n": 20,
+    "pos_vol_mode": "downside_fast",
+    "pos_vol_target_pct": 6.0,
+    "pos_early_exit_days": 5,
+    "pos_early_exit_ret_pct": -8.0,
+    "pos_cash_cal_days": true,
+    "pos_probe_frac": 0.65,
+    "pos_pyramid_days": 5,
+    "pos_pyramid_ret_pct": 3.5,
+    "pos_pyramid_add_mult": 0.55,
+    "pos_pyramid2_days": 10,
+    "pos_pyramid2_ret_pct": 10.0,
+    "pos_pyramid2_add_mult": 0.35,
+    "pos_cppi_floor_dd": 7.0,
+    "pos_cppi_min_scale": 0.3,
+    "pos_cash_sleeve": "allw_def"
+  },
+  "phases": [
+    0
+  ],
+  "idea": "Ultra-Def: 6T+PYR2+LEV1.15+DF6.0+CPPI7+allw_def",
+  "by": "AGY_R6"
+}

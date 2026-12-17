@@ -1,0 +1,29 @@
+{
+ "test": "NEU_T20V12_BUF40",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 18.08,
+ "max_dd": 11.83,
+ "calmar": 1.528,
+ "worst_dd": 11.83,
+ "is_calmar": 1.295,
+ "oos_calmar": 1.84,
+ "last2y_calmar": 0.628,
+ "worst_year": 0.42,
+ "uw_days": 439,
+ "vs": "LIVE2",
+ "d_cagr": -1.7,
+ "d_dd": -1.5,
+ "pass": false,
+ "by": "NEUTRAL",
+ "idea": "20 names with buffer 40 (BASE 2x ratio): is the gain from fewer names or the wider hold band?",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 12,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_top_n": 20,
+  "pos_buffer_n": 40,
+  "pos_exit_lock_mode": "defer"
+ }
+}

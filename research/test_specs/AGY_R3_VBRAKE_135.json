@@ -1,0 +1,25 @@
+{
+  "template": 32415,
+  "overrides": {
+    "capital": 1500000,
+    "pos_tranches": 3,
+    "pos_vol_lb_days": 21,
+    "pos_vol_max_lev": 1,
+    "pos_exit_lock_mode": "defer",
+    "pos_impact_coef": 1.0,
+    "pos_top_n": 20,
+    "pos_vol_mode": "downside_fast",
+    "pos_vol_target_pct": 8.0,
+    "pos_early_exit_days": 5,
+    "pos_early_exit_ret_pct": -8.0,
+    "pos_daily_vol_brake_mult": 1.35,
+    "pos_daily_vol_brake_lb": 10,
+    "pos_daily_vol_brake_min_cut": 0.12,
+    "pos_daily_vol_brake_cd": 3
+  },
+  "phases": [
+    0
+  ],
+  "idea": "Daily asymmetric vol brake 1.35x 10d",
+  "by": "AGY_R3"
+}

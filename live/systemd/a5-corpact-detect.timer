@@ -1,0 +1,6 @@
+[Unit]
+Description=A5 corp actions backstop 09:25 IST
+[Timer]
+OnCalendar=Mon..Fri 09:25 Asia/Kolkata
+[Install]
+WantedBy=timers.target

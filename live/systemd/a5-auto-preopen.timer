@@ -1,0 +1,7 @@
+[Unit]
+Description=A5 auto pre-open (orders rest until the opening tick) -- moved from 09:05 to 07:00 IST on 2026-09-23 for more resting buffer before the 09:15 open; nothing about this step needs same-morning data, it only fires what was already planned
+[Timer]
+OnCalendar=Mon..Fri 07:00 Asia/Kolkata
+Persistent=false
+[Install]
+WantedBy=timers.target

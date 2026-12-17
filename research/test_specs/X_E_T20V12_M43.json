@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_tranches": 3, "pos_vol_target_pct": 12, "pos_vol_lb_days": 21, "pos_vol_max_lev": 1, "pos_top_n": 20, "pos_exit_lock_mode": "defer", "pos_early_exit_days": 5, "pos_early_exit_ret_pct": -4.3}, "phases": [0, 3, 6], "idea": "early exit day5 <= -4.3%, T20V12", "by": "KAMAL-ASK"}

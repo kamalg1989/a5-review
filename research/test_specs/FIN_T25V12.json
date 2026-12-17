@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_tranches": 3, "pos_vol_target_pct": 12, "pos_vol_lb_days": 21, "pos_vol_max_lev": 1, "pos_top_n": 25, "pos_exit_lock_mode": "defer"}, "idea": "Diversified alternative on live structure: 25 names, vol target 12. Anchor re-run; must reproduce 18.21/11.46", "by": "JUDGE", "phases": [0, 3, 6, 9, 12, 15, 18]}

@@ -1,0 +1,22 @@
+{
+ "test": "LIVE",
+ "phases": 1,
+ "failed": 0,
+ "cagr": 18.26,
+ "max_dd": 13.02,
+ "calmar": 1.403,
+ "worst_dd": 13.02,
+ "is_calmar": 1.071,
+ "oos_calmar": 1.769,
+ "last2y_calmar": 0.743,
+ "worst_year": -3.0,
+ "uw_days": 488,
+ "d_cagr": -4.8,
+ "d_dd": -7.0,
+ "pass": true,
+ "by": "SETUP",
+ "idea": "LIVE ref 3T+VLB21 + exit lock realism",
+ "overrides": {
+  "pos_exit_lock_mode": "defer"
+ }
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=A5 corp actions: refresh NSE splits/bonuses, adjust history + A5 book
+[Service]
+Type=oneshot
+WorkingDirectory=/root/trade-execution-webhook/live_trading
+EnvironmentFile=/root/trade-execution-webhook/.env
+ExecStart=/root/trade-execution-webhook/venv/bin/python a5_corp_actions.py --refresh --apply
+StandardOutput=append:/root/trade-execution-webhook/live_trading/a5_corpact.log
+StandardError=append:/root/trade-execution-webhook/live_trading/a5_corpact.log

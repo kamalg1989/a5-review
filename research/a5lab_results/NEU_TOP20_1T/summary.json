@@ -1,0 +1,24 @@
+{
+ "test": "NEU_TOP20_1T",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 24.943,
+ "max_dd": 21.607,
+ "calmar": 1.162,
+ "worst_dd": 23.73,
+ "is_calmar": 1.021,
+ "oos_calmar": 1.504,
+ "last2y_calmar": 0.458,
+ "worst_year": -5.99,
+ "uw_days": 743,
+ "vs": "BASE",
+ "d_cagr": 1.88,
+ "d_dd": 1.59,
+ "pass": false,
+ "by": "NEUTRAL",
+ "idea": "Diagnostic vs BASE: 20 names on 1T without vol target; does concentration help alone, and what is worst-phase DD?",
+ "overrides": {
+  "pos_top_n": 20,
+  "pos_exit_lock_mode": "defer"
+ }
+}

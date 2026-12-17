@@ -1,0 +1,29 @@
+{
+ "test": "EX_T20V12_ATRTRIM50",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 18.75,
+ "max_dd": 11.66,
+ "calmar": 1.608,
+ "worst_dd": 11.66,
+ "is_calmar": 1.299,
+ "oos_calmar": 2.005,
+ "last2y_calmar": 0.611,
+ "worst_year": 0.24,
+ "uw_days": 439,
+ "vs": "LIVE2",
+ "d_cagr": -1.03,
+ "d_dd": -1.67,
+ "pass": true,
+ "by": "EXIT_SPECIALIST",
+ "idea": "On ATR breach sell half, not all; runner confirms whether the kept half is re-trimmed",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 12,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_top_n": 20,
+  "pos_atr_trim_pct": 50,
+  "pos_exit_lock_mode": "defer"
+ }
+}

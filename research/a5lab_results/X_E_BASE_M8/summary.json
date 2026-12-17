@@ -1,0 +1,25 @@
+{
+ "test": "X_E_BASE_M8",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 22.953,
+ "max_dd": 19.253,
+ "calmar": 1.197,
+ "worst_dd": 20.63,
+ "is_calmar": 0.989,
+ "oos_calmar": 1.552,
+ "last2y_calmar": 0.445,
+ "worst_year": -4.98,
+ "uw_days": 669,
+ "vs": "BASE",
+ "d_cagr": -0.11,
+ "d_dd": -0.76,
+ "pass": true,
+ "by": "KAMAL-ASK",
+ "idea": "early exit day5 <= -8%, 1T",
+ "overrides": {
+  "pos_exit_lock_mode": "defer",
+  "pos_early_exit_days": 5,
+  "pos_early_exit_ret_pct": -8.0
+ }
+}

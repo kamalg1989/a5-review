@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_atr_exempt_gain_pct": 20, "pos_exit_lock_mode": "defer"}, "idea": "Positions up 20%+ are exempt from the ATR ceiling so big winners keep running", "by": "AGGRESSIVE", "phases": [0, 7, 14]}

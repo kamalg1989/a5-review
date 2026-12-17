@@ -1,0 +1,29 @@
+{
+ "test": "FIN_T20V12_SLIP400",
+ "phases": 7,
+ "failed": 0,
+ "cagr": 17.493,
+ "max_dd": 12.853,
+ "calmar": 1.37,
+ "worst_dd": 14.11,
+ "is_calmar": 1.155,
+ "oos_calmar": 1.777,
+ "last2y_calmar": 0.472,
+ "worst_year": -4.81,
+ "uw_days": 920,
+ "vs": "LIVE2",
+ "d_cagr": -2.29,
+ "d_dd": -0.48,
+ "pass": false,
+ "by": "JUDGE",
+ "idea": "STRESS of best candidate: trigger-fill slip doubled from the 2.0% already passed to 4.0%; report fills touched",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 12,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_top_n": 20,
+  "pos_trigger_fill_slip_pct": 4.0,
+  "pos_exit_lock_mode": "defer"
+ }
+}

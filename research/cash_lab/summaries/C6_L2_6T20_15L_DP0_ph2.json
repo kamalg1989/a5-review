@@ -1,0 +1,33 @@
+{
+  "tag": "C6_L2_6T20_15L_DP0",
+  "phase": 2,
+  "n_tranches": 6,
+  "n_trades": 7873,
+  "end_date": "2026-10-30",
+  "end_eq": 29703114.01,
+  "full": {
+    "cagr": 20.77,
+    "max_dd": 12.66,
+    "calmar": 1.641
+  },
+  "active12": {
+    "cagr": 21.85,
+    "max_dd": 12.66,
+    "calmar": 1.726
+  },
+  "IS": {
+    "cagr": 18.99,
+    "max_dd": 12.61,
+    "calmar": 1.506
+  },
+  "OOS": {
+    "cagr": 24.39,
+    "max_dd": 12.66,
+    "calmar": 1.927
+  },
+  "l24_26": {
+    "cagr": 8.63,
+    "max_dd": 12.66,
+    "calmar": 0.682
+  }
+}

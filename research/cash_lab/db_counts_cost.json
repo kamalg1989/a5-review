@@ -1,0 +1,11 @@
+{
+  "before": {
+    "backtest_runs": 3212,
+    "backtest_trades": 2142553
+  },
+  "after": {
+    "backtest_runs": 3212,
+    "backtest_trades": 2142553
+  },
+  "zero_writes_verified": true
+}

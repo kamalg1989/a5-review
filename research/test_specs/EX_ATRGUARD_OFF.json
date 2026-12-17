@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_atr_daily_exit": false, "pos_exit_lock_mode": "defer"}, "idea": "DIAGNOSTIC on BASE 1T: turn off the daily ATR exit, keep the ATR entry filter, to price what the guard adds. Judge vs BASE", "by": "EXIT_SPECIALIST", "phases": [0, 7, 14]}

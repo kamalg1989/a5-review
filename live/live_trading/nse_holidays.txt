@@ -1,0 +1,2 @@
+# NSE trading holidays, YYYY-MM-DD, one per line. a5_sweep.py places no orders on these days.
+2026-12-25

@@ -1,0 +1,10 @@
+[Unit]
+Description=A5 morning data pipeline -- gets T-1's official close ready before the 11:30 IST plan-generation step (2026-09-23, closes the one-session signal lag)
+After=network.target postgresql.service
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/root/trade-execution-webhook
+EnvironmentFile=/root/trade-execution-webhook/.env
+ExecStart=/bin/bash /root/trade-execution-webhook/market_data_setup/scripts/daily_pipeline.sh

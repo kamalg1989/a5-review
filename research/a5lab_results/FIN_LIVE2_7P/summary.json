@@ -1,0 +1,27 @@
+{
+ "test": "FIN_LIVE2_7P",
+ "phases": 7,
+ "failed": 0,
+ "cagr": 19.499,
+ "max_dd": 14.443,
+ "calmar": 1.354,
+ "worst_dd": 15.92,
+ "is_calmar": 1.06,
+ "oos_calmar": 1.828,
+ "last2y_calmar": 0.557,
+ "worst_year": -5.55,
+ "uw_days": 716,
+ "vs": "LIVE2",
+ "d_cagr": -0.28,
+ "d_dd": 1.11,
+ "pass": false,
+ "by": "SETUP",
+ "idea": "LIVE2 yardstick on the same 7 start dates as the FIN_ finalists (fair final comparison)",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 15,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_exit_lock_mode": "defer"
+ }
+}

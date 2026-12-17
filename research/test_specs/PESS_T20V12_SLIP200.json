@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_tranches": 3, "pos_vol_target_pct": 12, "pos_vol_lb_days": 21, "pos_vol_max_lev": 1, "pos_top_n": 20, "pos_trigger_fill_slip_pct": 2.0, "pos_exit_lock_mode": "defer"}, "idea": "STRESS + knob probe: buys 2% worse on the leading setup; report fills touched", "by": "PESSIMIST", "phases": [0, 7, 14]}

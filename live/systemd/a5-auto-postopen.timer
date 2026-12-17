@@ -1,0 +1,8 @@
+[Unit]
+Description=A5 auto post-open reconciliation
+[Timer]
+OnCalendar=Mon..Fri 09:35 Asia/Kolkata
+OnCalendar=Mon..Fri 15:45 Asia/Kolkata
+Persistent=false
+[Install]
+WantedBy=timers.target

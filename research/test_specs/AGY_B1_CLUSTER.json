@@ -1,0 +1,20 @@
+{
+  "template": 32415,
+  "overrides": {
+    "capital": 1500000,
+    "pos_tranches": 3,
+    "pos_vol_target_pct": 15,
+    "pos_vol_lb_days": 21,
+    "pos_vol_max_lev": 1,
+    "pos_exit_lock_mode": "defer",
+    "pos_impact_coef": 1.0,
+    "pos_max_cluster_pct": 20.0,
+    "pos_cluster_corr_threshold": 0.55,
+    "pos_cluster_lookback_days": 63
+  },
+  "phases": [
+    0
+  ],
+  "idea": "Correlation-cluster cap 20%",
+  "by": "AGY"
+}

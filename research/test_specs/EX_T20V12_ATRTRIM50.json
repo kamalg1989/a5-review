@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_tranches": 3, "pos_vol_target_pct": 12, "pos_vol_lb_days": 21, "pos_vol_max_lev": 1, "pos_top_n": 20, "pos_atr_trim_pct": 50, "pos_exit_lock_mode": "defer"}, "idea": "On ATR breach sell half, not all; runner confirms whether the kept half is re-trimmed", "by": "EXIT_SPECIALIST", "phases": [0, 7, 14]}

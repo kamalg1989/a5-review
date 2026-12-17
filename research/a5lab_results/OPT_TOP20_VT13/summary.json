@@ -1,0 +1,28 @@
+{
+ "test": "OPT_TOP20_VT13",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 19.84,
+ "max_dd": 12.17,
+ "calmar": 1.63,
+ "worst_dd": 12.17,
+ "is_calmar": 1.313,
+ "oos_calmar": 2.062,
+ "last2y_calmar": 0.573,
+ "worst_year": 0.87,
+ "uw_days": 439,
+ "vs": "LIVE2",
+ "d_cagr": 0.06,
+ "d_dd": -1.16,
+ "pass": true,
+ "by": "OPTIMIST",
+ "idea": "20 names with vol target 13 on 3T: aim DD<=12 with CAGR>=18; judge vs OPT_CTRL_3TVLB",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 13,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_top_n": 20,
+  "pos_exit_lock_mode": "defer"
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "tag": "BRK_LIVE2_6T20",
+  "phase": 0,
+  "n_tranches": 6,
+  "n_trades": 7895,
+  "end_date": "2026-10-30",
+  "end_eq": 28562038.35,
+  "full": {
+    "cagr": 20.47,
+    "max_dd": 12.73,
+    "calmar": 1.608
+  },
+  "active12": {
+    "cagr": 21.51,
+    "max_dd": 12.73,
+    "calmar": 1.69
+  },
+  "IS": {
+    "cagr": 17.94,
+    "max_dd": 12.73,
+    "calmar": 1.41
+  },
+  "OOS": {
+    "cagr": 24.73,
+    "max_dd": 12.6,
+    "calmar": 1.963
+  },
+  "l24_26": {
+    "cagr": 8.41,
+    "max_dd": 12.6,
+    "calmar": 0.668
+  }
+}

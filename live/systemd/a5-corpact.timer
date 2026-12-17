@@ -1,0 +1,7 @@
+[Unit]
+Description=A5 corp actions daily 06:45 IST (before 07:00 preopen)
+[Timer]
+OnCalendar=Mon..Fri 06:45 Asia/Kolkata
+Persistent=true
+[Install]
+WantedBy=timers.target

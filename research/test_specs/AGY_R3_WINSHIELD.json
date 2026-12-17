@@ -1,0 +1,23 @@
+{
+  "template": 32415,
+  "overrides": {
+    "capital": 1500000,
+    "pos_tranches": 3,
+    "pos_vol_lb_days": 21,
+    "pos_vol_max_lev": 1,
+    "pos_exit_lock_mode": "defer",
+    "pos_impact_coef": 1.0,
+    "pos_top_n": 20,
+    "pos_vol_mode": "downside_fast",
+    "pos_vol_target_pct": 8.0,
+    "pos_early_exit_days": 5,
+    "pos_early_exit_ret_pct": -8.0,
+    "pos_loser_buffer_n": 35,
+    "pos_winner_shield_gain_pct": 25.0
+  },
+  "phases": [
+    0
+  ],
+  "idea": "Loser buf 35 + SMA50 shield for +25% winners",
+  "by": "AGY_R3"
+}

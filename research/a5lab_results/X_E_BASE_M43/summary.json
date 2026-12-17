@@ -1,0 +1,25 @@
+{
+ "test": "X_E_BASE_M43",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 21.653,
+ "max_dd": 19.193,
+ "calmar": 1.128,
+ "worst_dd": 19.42,
+ "is_calmar": 0.922,
+ "oos_calmar": 1.451,
+ "last2y_calmar": 0.378,
+ "worst_year": -4.83,
+ "uw_days": 690,
+ "vs": "BASE",
+ "d_cagr": -1.41,
+ "d_dd": -0.82,
+ "pass": false,
+ "by": "KAMAL-ASK",
+ "idea": "early exit day5 <= -4.3%, 1T",
+ "overrides": {
+  "pos_exit_lock_mode": "defer",
+  "pos_early_exit_days": 5,
+  "pos_early_exit_ret_pct": -4.3
+ }
+}

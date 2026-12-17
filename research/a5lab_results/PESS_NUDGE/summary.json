@@ -1,0 +1,25 @@
+{
+ "test": "PESS_NUDGE",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 22.88,
+ "max_dd": 23.043,
+ "calmar": 0.995,
+ "worst_dd": 24.12,
+ "is_calmar": 0.952,
+ "oos_calmar": 1.242,
+ "last2y_calmar": 0.293,
+ "worst_year": -5.06,
+ "uw_days": 757,
+ "d_cagr": -0.18,
+ "d_dd": 3.03,
+ "pass": false,
+ "by": "PESSIMIST",
+ "idea": "STRESS: nudge three tuned thresholds (ATR max 5.5, extension 3.0, ATR rel 1.75); a real edge sits on a plateau. Not an adoption candidate",
+ "overrides": {
+  "pos_atr_max_pct": 5.5,
+  "pos_max_extension_x": 3.0,
+  "pos_atr_rel_mult": 1.75,
+  "pos_exit_lock_mode": "defer"
+ }
+}

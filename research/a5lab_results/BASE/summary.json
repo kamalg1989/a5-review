@@ -1,0 +1,19 @@
+{
+ "test": "BASE",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 23.06,
+ "max_dd": 20.017,
+ "calmar": 1.155,
+ "worst_dd": 21.31,
+ "is_calmar": 0.926,
+ "oos_calmar": 1.506,
+ "last2y_calmar": 0.472,
+ "worst_year": -4.79,
+ "uw_days": 659,
+ "by": "SETUP",
+ "idea": "BASE A5 1T + exit lock realism",
+ "overrides": {
+  "pos_exit_lock_mode": "defer"
+ }
+}

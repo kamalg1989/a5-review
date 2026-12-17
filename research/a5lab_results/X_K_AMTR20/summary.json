@@ -1,0 +1,29 @@
+{
+ "test": "X_K_AMTR20",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 17.887,
+ "max_dd": 14.09,
+ "calmar": 1.27,
+ "worst_dd": 14.42,
+ "is_calmar": 1.0,
+ "oos_calmar": 1.607,
+ "last2y_calmar": 0.421,
+ "worst_year": -4.49,
+ "uw_days": 755,
+ "vs": "LIVE2",
+ "d_cagr": -1.89,
+ "d_dd": 0.76,
+ "pass": false,
+ "by": "KAMAL-ASK",
+ "idea": "A5 + new-A5 safety parts 2026-12-08",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 15,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_exit_lock_mode": "defer",
+  "pos_absmom_gate": true,
+  "pos_trail_nx_pct": 20
+ }
+}

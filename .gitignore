@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.npz
+*.sqlite
+data/
+curves/

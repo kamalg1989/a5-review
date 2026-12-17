@@ -1,0 +1,28 @@
+{
+ "test": "DEF_TOP20_VT12",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 18.99,
+ "max_dd": 11.47,
+ "calmar": 1.656,
+ "worst_dd": 11.47,
+ "is_calmar": 1.34,
+ "oos_calmar": 2.149,
+ "last2y_calmar": 0.613,
+ "worst_year": 1.15,
+ "uw_days": 438,
+ "vs": "LIVE2",
+ "d_cagr": -0.79,
+ "d_dd": -1.86,
+ "pass": true,
+ "by": "DEFENSIVE",
+ "idea": "20 names with vol target 12 on 3T: buys DD margin (~11.5) with TOP20's extra return; maps the VT dial beside TOP20_VT13",
+ "overrides": {
+  "pos_tranches": 3,
+  "pos_vol_target_pct": 12,
+  "pos_vol_lb_days": 21,
+  "pos_vol_max_lev": 1,
+  "pos_top_n": 20,
+  "pos_exit_lock_mode": "defer"
+ }
+}

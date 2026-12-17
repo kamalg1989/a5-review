@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the A5 morning data pipeline at 10:00 IST -- Dhan publishes the prior session's official close by mid-morning, measured ready by ~11:03 IST on 23 Sep. Same daily_pipeline.sh as the 18:00 evening run (idempotent, self-healing); this run exists so a5-auto-evening (11:30 IST) plans tomorrow off yesterday's close instead of the day before's.
+Requires=a5-morning-pipeline.service
+
+[Timer]
+OnCalendar=Mon..Fri 10:00 Asia/Kolkata
+Persistent=true
+Unit=a5-morning-pipeline.service
+
+[Install]
+WantedBy=timers.target

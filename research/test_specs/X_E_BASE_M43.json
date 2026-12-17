@@ -1,0 +1,1 @@
+{"template": 32415, "overrides": {"pos_exit_lock_mode": "defer", "pos_early_exit_days": 5, "pos_early_exit_ret_pct": -4.3}, "phases": [0, 7, 14], "idea": "early exit day5 <= -4.3%, 1T", "by": "KAMAL-ASK"}

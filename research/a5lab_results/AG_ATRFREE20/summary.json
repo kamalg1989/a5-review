@@ -1,0 +1,23 @@
+{
+ "test": "AG_ATRFREE20",
+ "phases": 3,
+ "failed": 0,
+ "cagr": 23.24,
+ "max_dd": 20.013,
+ "calmar": 1.165,
+ "worst_dd": 21.3,
+ "is_calmar": 0.925,
+ "oos_calmar": 1.527,
+ "last2y_calmar": 0.479,
+ "worst_year": -4.77,
+ "uw_days": 663,
+ "d_cagr": 0.18,
+ "d_dd": -0.0,
+ "pass": false,
+ "by": "AGGRESSIVE",
+ "idea": "Positions up 20%+ are exempt from the ATR ceiling so big winners keep running",
+ "overrides": {
+  "pos_atr_exempt_gain_pct": 20,
+  "pos_exit_lock_mode": "defer"
+ }
+}

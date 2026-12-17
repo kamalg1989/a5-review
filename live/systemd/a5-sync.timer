@@ -1,0 +1,10 @@
+[Unit]
+Description=A5 fill sync, after the open and after the close
+
+[Timer]
+OnCalendar=Mon..Fri 09:45 Asia/Kolkata
+OnCalendar=Mon..Fri 15:45 Asia/Kolkata
+Persistent=true
+
+[Install]
+WantedBy=timers.target

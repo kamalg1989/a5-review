@@ -1,0 +1,8 @@
+[Unit]
+Description=A5 auto: mark, ATR guard, plan tomorrow, verify
+After=network-online.target postgresql.service a5-morning-pipeline.service
+[Service]
+Type=oneshot
+WorkingDirectory=/root/trade-execution-webhook
+EnvironmentFile=/root/trade-execution-webhook/.env
+ExecStart=/root/trade-execution-webhook/venv/bin/python live_trading/a5_auto.py --step evening
